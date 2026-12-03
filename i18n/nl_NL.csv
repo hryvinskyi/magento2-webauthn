@@ -1,0 +1,6 @@
+"The passkey could not be verified.","De passkey kon niet worden geverifieerd."
+"The secure base URL of store view %1 names no host, so passkeys cannot be used there.","De beveiligde basis-URL van store view %1 noemt geen host, dus passkeys kunnen daar niet worden gebruikt."
+"Passkeys (WebAuthn)","Passkeys (WebAuthn)"
+"Relying Party","Relying party"
+"Relying party name","Naam van de relying party"
+"The name browsers show when a customer creates a passkey. Empty: the store name, else the store's host.","De naam die browsers tonen wanneer een klant een passkey aanmaakt. Leeg: de winkelnaam, anders de host van de winkel."

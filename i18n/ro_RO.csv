@@ -1,0 +1,6 @@
+"The passkey could not be verified.","Cheia de acces nu a putut fi verificată."
+"The secure base URL of store view %1 names no host, so passkeys cannot be used there.","URL-ul de bază securizat al vizualizării magazinului %1 nu indică o gazdă, deci cheile de acces nu pot fi folosite acolo."
+"Passkeys (WebAuthn)","Chei de acces (WebAuthn)"
+"Relying Party","Parte de încredere"
+"Relying party name","Numele părții de încredere"
+"The name browsers show when a customer creates a passkey. Empty: the store name, else the store's host.","Numele afișat de browsere când un client creează o cheie de acces. Gol: numele magazinului, altfel gazda magazinului."

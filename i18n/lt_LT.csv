@@ -1,0 +1,6 @@
+"The passkey could not be verified.","Slaptarakčio patikrinti nepavyko."
+"The secure base URL of store view %1 names no host, so passkeys cannot be used there.","Parduotuvės rodinio %1 saugus bazinis URL nenurodo domeno, todėl ten slaptarakčių naudoti negalima."
+"Passkeys (WebAuthn)","Slaptarakčiai (WebAuthn)"
+"Relying Party","Relying Party"
+"Relying party name","Relying party pavadinimas"
+"The name browsers show when a customer creates a passkey. Empty: the store name, else the store's host.","Pavadinimas, kurį naršyklės rodo, kai klientas kuria slaptaraktį. Jei tuščia: parduotuvės pavadinimas, kitaip parduotuvės domenas."

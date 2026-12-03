@@ -1,0 +1,6 @@
+"The passkey could not be verified.","A hozzáférési kulcsot nem sikerült ellenőrizni."
+"The secure base URL of store view %1 names no host, so passkeys cannot be used there.","A(z) %1 áruházi nézet biztonságos alap URL-je nem tartalmaz állomásnevet, ezért itt nem használhatók hozzáférési kulcsok."
+"Passkeys (WebAuthn)","Hozzáférési kulcsok (WebAuthn)"
+"Relying Party","Függő fél"
+"Relying party name","A függő fél neve"
+"The name browsers show when a customer creates a passkey. Empty: the store name, else the store's host.","A böngészők által megjelenített név, amikor a vásárló hozzáférési kulcsot hoz létre. Ha üres: az áruház neve, ennek hiányában az áruház állomásneve."

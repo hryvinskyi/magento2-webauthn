@@ -1,0 +1,6 @@
+"The passkey could not be verified.","Ključa za dostop ni bilo mogoče preveriti."
+"The secure base URL of store view %1 names no host, so passkeys cannot be used there.","Varni osnovni URL pogleda trgovine %1 ne navaja gostitelja, zato tam ključev za dostop ni mogoče uporabljati."
+"Passkeys (WebAuthn)","Ključi za dostop (WebAuthn)"
+"Relying Party","Zaupajoča stran"
+"Relying party name","Ime zaupajoče strani"
+"The name browsers show when a customer creates a passkey. Empty: the store name, else the store's host.","Ime, ki ga brskalniki prikažejo, ko stranka ustvari ključ za dostop. Prazno: ime trgovine, sicer gostitelj trgovine."

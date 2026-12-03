@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright (c) 2026. Volodymyr Hryvinskyi. All rights reserved.
+ * Author: Volodymyr Hryvinskyi <volodymyr@hryvinskyi.com>
+ * GitHub: https://github.com/hryvinskyi
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <preference for="Hryvinskyi\WebAuthn\Api\RelyingPartyResolverInterface"
+                type="Hryvinskyi\WebAuthn\Model\RelyingPartyResolver"/>
+    <preference for="Hryvinskyi\WebAuthn\Api\ChallengeGeneratorInterface"
+                type="Hryvinskyi\WebAuthn\Model\RandomChallengeGenerator"/>
+    <preference for="Hryvinskyi\WebAuthn\Api\CreationOptionsBuilderInterface"
+                type="Hryvinskyi\WebAuthn\Model\CreationOptionsBuilder"/>
+    <preference for="Hryvinskyi\WebAuthn\Api\RequestOptionsBuilderInterface"
+                type="Hryvinskyi\WebAuthn\Model\RequestOptionsBuilder"/>
+    <preference for="Hryvinskyi\WebAuthn\Api\ResponseParserInterface"
+                type="Hryvinskyi\WebAuthn\Model\ResponseParser"/>
+    <preference for="Hryvinskyi\WebAuthn\Api\CeremonyVerifierInterface"
+                type="Hryvinskyi\WebAuthn\Model\LbuchsCeremonyVerifier"/>
+    <preference for="Hryvinskyi\WebAuthn\Api\Base64UrlInterface"
+                type="Hryvinskyi\WebAuthn\Model\Base64Url"/>
+    <preference for="Hryvinskyi\WebAuthn\Api\UserEntityFactoryInterface"
+                type="Hryvinskyi\WebAuthn\Model\Data\UserEntityFactoryAdapter"/>
+    <preference for="Hryvinskyi\WebAuthn\Api\StoredCredentialFactoryInterface"
+                type="Hryvinskyi\WebAuthn\Model\Data\StoredCredentialFactoryAdapter"/>
+    <preference for="Hryvinskyi\WebAuthn\Api\Data\RelyingPartyInterface"
+                type="Hryvinskyi\WebAuthn\Model\Data\RelyingParty"/>
+    <preference for="Hryvinskyi\WebAuthn\Api\Data\UserEntityInterface"
+                type="Hryvinskyi\WebAuthn\Model\Data\UserEntity"/>
+    <preference for="Hryvinskyi\WebAuthn\Api\Data\RegistrationResponseInterface"
+                type="Hryvinskyi\WebAuthn\Model\Data\RegistrationResponse"/>
+    <preference for="Hryvinskyi\WebAuthn\Api\Data\AssertionResponseInterface"
+                type="Hryvinskyi\WebAuthn\Model\Data\AssertionResponse"/>
+    <preference for="Hryvinskyi\WebAuthn\Api\Data\StoredCredentialInterface"
+                type="Hryvinskyi\WebAuthn\Model\Data\StoredCredential"/>
+    <preference for="Hryvinskyi\WebAuthn\Api\Data\RegisteredCredentialInterface"
+                type="Hryvinskyi\WebAuthn\Model\Data\RegisteredCredential"/>
+    <preference for="Hryvinskyi\WebAuthn\Api\Data\AssertionResultInterface"
+                type="Hryvinskyi\WebAuthn\Model\Data\AssertionResult"/>
+</config>

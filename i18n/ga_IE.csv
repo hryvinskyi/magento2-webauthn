@@ -1,0 +1,6 @@
+"The passkey could not be verified.","Níorbh fhéidir an eochair rochtana a fhíorú."
+"The secure base URL of store view %1 names no host, so passkeys cannot be used there.","Ní ainmníonn bun-URL slán amharc an stóir %1 aon óstach, mar sin ní féidir eochracha rochtana a úsáid ann."
+"Passkeys (WebAuthn)","Eochracha rochtana (WebAuthn)"
+"Relying Party","Páirtí iontaobhach"
+"Relying party name","Ainm an pháirtí iontaobhaigh"
+"The name browsers show when a customer creates a passkey. Empty: the store name, else the store's host.","An t-ainm a thaispeánann brabhsálaithe nuair a chruthaíonn custaiméir eochair rochtana. Folamh: ainm an stóir, nó óstach an stóir mura bhfuil sé ann."

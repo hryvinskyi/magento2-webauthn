@@ -1,0 +1,6 @@
+"The passkey could not be verified.","Δεν ήταν δυνατή η επαλήθευση του κλειδιού πρόσβασης."
+"The secure base URL of store view %1 names no host, so passkeys cannot be used there.","Η ασφαλής βασική διεύθυνση URL της προβολής καταστήματος %1 δεν αναφέρει κεντρικό υπολογιστή, γι' αυτό δεν μπορούν να χρησιμοποιηθούν εκεί κλειδιά πρόσβασης."
+"Passkeys (WebAuthn)","Κλειδιά πρόσβασης (WebAuthn)"
+"Relying Party","Εμπιστευόμενο μέρος (Relying Party)"
+"Relying party name","Όνομα εμπιστευόμενου μέρους"
+"The name browsers show when a customer creates a passkey. Empty: the store name, else the store's host.","Το όνομα που εμφανίζουν τα προγράμματα περιήγησης όταν ένας πελάτης δημιουργεί κλειδί πρόσβασης. Αν είναι κενό: το όνομα του καταστήματος, διαφορετικά ο κεντρικός υπολογιστής του καταστήματος."

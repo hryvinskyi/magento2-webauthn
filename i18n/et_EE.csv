@@ -1,0 +1,6 @@
+"The passkey could not be verified.","Pääsuvõtit ei õnnestunud kontrollida."
+"The secure base URL of store view %1 names no host, so passkeys cannot be used there.","Poevaate %1 turvalises baas-URL-is puudub hostinimi, mistõttu ei saa seal pääsuvõtmeid kasutada."
+"Passkeys (WebAuthn)","Pääsuvõtmed (WebAuthn)"
+"Relying Party","Usaldav osapool"
+"Relying party name","Usaldava osapoole nimi"
+"The name browsers show when a customer creates a passkey. Empty: the store name, else the store's host.","Nimi, mida brauserid näitavad, kui klient loob pääsuvõtme. Tühi: poe nimi, vastasel juhul poe host."

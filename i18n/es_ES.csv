@@ -1,0 +1,6 @@
+"The passkey could not be verified.","No se ha podido verificar la llave de acceso."
+"The secure base URL of store view %1 names no host, so passkeys cannot be used there.","La URL base segura de la vista de tienda %1 no indica ningún host, por lo que no se pueden usar llaves de acceso allí."
+"Passkeys (WebAuthn)","Llaves de acceso (WebAuthn)"
+"Relying Party","Parte de confianza"
+"Relying party name","Nombre de la parte de confianza"
+"The name browsers show when a customer creates a passkey. Empty: the store name, else the store's host.","El nombre que muestran los navegadores cuando un cliente crea una llave de acceso. Si está vacío: el nombre de la tienda o, si no, el host de la tienda."

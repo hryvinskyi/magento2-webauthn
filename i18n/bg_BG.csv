@@ -1,0 +1,6 @@
+"The passkey could not be verified.","Ключът за достъп не можа да бъде потвърден."
+"The secure base URL of store view %1 names no host, so passkeys cannot be used there.","Защитеният основен URL адрес на изгледа на магазина %1 не съдържа хост, затова ключове за достъп не могат да се използват там."
+"Passkeys (WebAuthn)","Ключове за достъп (WebAuthn)"
+"Relying Party","Доверяваща се страна (Relying Party)"
+"Relying party name","Име на доверяващата се страна"
+"The name browsers show when a customer creates a passkey. Empty: the store name, else the store's host.","Името, което браузърите показват, когато клиент създава ключ за достъп. Ако е празно: името на магазина, а иначе хостът на магазина."

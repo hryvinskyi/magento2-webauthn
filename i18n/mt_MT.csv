@@ -1,0 +1,6 @@
+"The passkey could not be verified.","Il-passkey ma setgħetx tiġi vverifikata."
+"The secure base URL of store view %1 names no host, so passkeys cannot be used there.","L-URL bażi sigur tal-view tal-maħżen %1 ma jsemmi l-ebda host, għalhekk il-passkeys ma jistgħux jintużaw hemmhekk."
+"Passkeys (WebAuthn)","Passkeys (WebAuthn)"
+"Relying Party","Relying Party"
+"Relying party name","Isem tar-relying party"
+"The name browsers show when a customer creates a passkey. Empty: the store name, else the store's host.","L-isem li l-brawżers juru meta klijent joħloq passkey. Vojt: l-isem tal-maħżen, jew inkella l-host tal-maħżen."

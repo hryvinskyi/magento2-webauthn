@@ -1,0 +1,32 @@
+{
+    "name": "hryvinskyi/magento2-webauthn",
+    "description": "WebAuthn relying-party ceremonies for Magento 2: the options a browser needs to create or use a passkey, parsing of what the browser returns, and verification of registrations and assertions, with a browser client any widget can import. Stores nothing: the consumer keeps credentials and challenges.",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Volodymyr Hryvinskyi",
+            "email": "volodymyr@hryvinskyi.com"
+        }
+    ],
+    "require": {
+        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
+        "ext-json": "*",
+        "ext-openssl": "*",
+        "ext-sodium": "*",
+        "lbuchs/webauthn": "^2.2",
+        "magento/framework": "*",
+        "magento/module-backend": "*",
+        "magento/module-config": "*",
+        "magento/module-store": "*"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Hryvinskyi\\WebAuthn\\": ""
+        }
+    }
+}

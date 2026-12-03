@@ -1,0 +1,6 @@
+"The passkey could not be verified.","Přístupový klíč se nepodařilo ověřit."
+"The secure base URL of store view %1 names no host, so passkeys cannot be used there.","Zabezpečená základní URL zobrazení obchodu %1 neuvádí žádného hostitele, proto se tam přístupové klíče nedají použít."
+"Passkeys (WebAuthn)","Přístupové klíče (WebAuthn)"
+"Relying Party","Důvěryhodná strana (Relying Party)"
+"Relying party name","Název důvěryhodné strany"
+"The name browsers show when a customer creates a passkey. Empty: the store name, else the store's host.","Název, který prohlížeče zobrazí, když zákazník vytváří přístupový klíč. Když je prázdné: název obchodu, jinak hostitel obchodu."

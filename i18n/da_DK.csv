@@ -1,0 +1,6 @@
+"The passkey could not be verified.","Adgangsnøglen kunne ikke verificeres."
+"The secure base URL of store view %1 names no host, so passkeys cannot be used there.","Den sikre basis-URL for butiksvisningen %1 angiver ingen vært, så adgangsnøgler kan ikke bruges der."
+"Passkeys (WebAuthn)","Adgangsnøgler (WebAuthn)"
+"Relying Party","Betroende part (Relying Party)"
+"Relying party name","Navn på den betroende part"
+"The name browsers show when a customer creates a passkey. Empty: the store name, else the store's host.","Navnet, som browsere viser, når en kunde opretter en adgangsnøgle. Tomt: butikkens navn, ellers butikkens vært."

@@ -1,0 +1,6 @@
+"The passkey could not be verified.","Pristupni ključ nije moguće provjeriti."
+"The secure base URL of store view %1 names no host, so passkeys cannot be used there.","Sigurni osnovni URL prikaza trgovine %1 ne navodi host, pa se pristupni ključevi tamo ne mogu koristiti."
+"Passkeys (WebAuthn)","Pristupni ključevi (WebAuthn)"
+"Relying Party","Pouzdana strana"
+"Relying party name","Naziv pouzdane strane"
+"The name browsers show when a customer creates a passkey. Empty: the store name, else the store's host.","Naziv koji preglednici prikazuju kada kupac izrađuje pristupni ključ. Ako je prazno: naziv trgovine, a inače host trgovine."

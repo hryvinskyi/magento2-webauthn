@@ -1,0 +1,6 @@
+"The passkey could not be verified.","Prístupový kľúč sa nepodarilo overiť."
+"The secure base URL of store view %1 names no host, so passkeys cannot be used there.","Zabezpečená základná URL adresa pohľadu obchodu %1 neuvádza hostiteľa, preto sa tam prístupové kľúče nedajú používať."
+"Passkeys (WebAuthn)","Prístupové kľúče (WebAuthn)"
+"Relying Party","Spoliehajúca sa strana"
+"Relying party name","Názov spoliehajúcej sa strany"
+"The name browsers show when a customer creates a passkey. Empty: the store name, else the store's host.","Názov, ktorý prehliadače zobrazia, keď zákazník vytvára prístupový kľúč. Prázdne: názov obchodu, inak hostiteľ obchodu."

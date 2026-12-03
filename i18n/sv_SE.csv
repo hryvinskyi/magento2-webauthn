@@ -1,0 +1,6 @@
+"The passkey could not be verified.","Passkeyn kunde inte verifieras."
+"The secure base URL of store view %1 names no host, so passkeys cannot be used there.","Den säkra bas-URL:en för butiksvyn %1 anger ingen värd, så passkeys kan inte användas där."
+"Passkeys (WebAuthn)","Passkeys (WebAuthn)"
+"Relying Party","Förlitande part"
+"Relying party name","Namn på förlitande part"
+"The name browsers show when a customer creates a passkey. Empty: the store name, else the store's host.","Namnet som webbläsare visar när en kund skapar en passkey. Tomt: butikens namn, annars butikens värd."

@@ -1,0 +1,23 @@
+parameters:
+    level: 10
+    phpVersion: 80100
+    paths:
+        - .
+    excludePaths:
+        - vendor (?)
+        - Test/Js/node_modules (?)
+    bootstrapFiles:
+        - ../../../../vendor/autoload.php
+        - ../../../../dev/tests/integration/framework/autoload.php
+    scanFiles:
+        - Test/phpstan/generated/WebAuthnFactory.php
+        - Test/phpstan/generated/RelyingPartyInterfaceFactory.php
+        - Test/phpstan/generated/UserEntityInterfaceFactory.php
+        - Test/phpstan/generated/RegistrationResponseInterfaceFactory.php
+        - Test/phpstan/generated/AssertionResponseInterfaceFactory.php
+        - Test/phpstan/generated/StoredCredentialInterfaceFactory.php
+        - Test/phpstan/generated/RegisteredCredentialInterfaceFactory.php
+        - Test/phpstan/generated/AssertionResultInterfaceFactory.php
+    scanDirectories:
+        - ../../../../generated/code
+        - ../../../../dev/tests/integration/framework

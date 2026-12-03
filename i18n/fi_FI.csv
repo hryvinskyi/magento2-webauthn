@@ -1,0 +1,6 @@
+"The passkey could not be verified.","Pääsyavainta ei voitu vahvistaa."
+"The secure base URL of store view %1 names no host, so passkeys cannot be used there.","Myymälänäkymän %1 suojatussa perus-URL-osoitteessa ei ole isäntää, joten pääsyavaimia ei voi käyttää siellä."
+"Passkeys (WebAuthn)","Pääsyavaimet (WebAuthn)"
+"Relying Party","Luottava osapuoli"
+"Relying party name","Luottavan osapuolen nimi"
+"The name browsers show when a customer creates a passkey. Empty: the store name, else the store's host.","Nimi, jonka selaimet näyttävät, kun asiakas luo pääsyavaimen. Jos tyhjä: myymälän nimi, muuten myymälän isäntä."

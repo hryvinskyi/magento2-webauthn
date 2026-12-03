@@ -1,0 +1,6 @@
+"The passkey could not be verified.","Piekļuves atslēgu neizdevās pārbaudīt."
+"The secure base URL of store view %1 names no host, so passkeys cannot be used there.","Veikala skata %1 drošajā pamata URL nav norādīts domēns, tāpēc tur nevar izmantot piekļuves atslēgas."
+"Passkeys (WebAuthn)","Piekļuves atslēgas (WebAuthn)"
+"Relying Party","Relying Party"
+"Relying party name","Relying party nosaukums"
+"The name browsers show when a customer creates a passkey. Empty: the store name, else the store's host.","Nosaukums, ko pārlūkprogrammas rāda, kad klients izveido piekļuves atslēgu. Ja tukšs: veikala nosaukums, citādi veikala domēns."

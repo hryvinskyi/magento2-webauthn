@@ -1,0 +1,6 @@
+"The passkey could not be verified.","Не вдалося перевірити ключ доступу."
+"The secure base URL of store view %1 names no host, so passkeys cannot be used there.","Захищений базовий URL перегляду магазину %1 не містить хоста, тому ключі доступу там використовувати не можна."
+"Passkeys (WebAuthn)","Ключі доступу (WebAuthn)"
+"Relying Party","Довірена сторона"
+"Relying party name","Назва довіреної сторони"
+"The name browsers show when a customer creates a passkey. Empty: the store name, else the store's host.","Назва, яку браузери показують, коли клієнт створює ключ доступу. Порожньо: назва магазину, інакше хост магазину."
